@@ -9,7 +9,6 @@
     #container{
         width: 500px;
         height: 500px;
-        background-color: yellow;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -18,22 +17,9 @@
     }
 </style>
 <body>
-    
     <div id="container">
-        <button onclick="fun()">click</button>
-        <button onclick="rev()">back</button>
+        <button onclick="document.getElementById('container').style.backgroundColor='purple'">upward</button>
+        <button onclick="document.getElementById('container').style.backgroundColor='green'">backward</button>
     </div>
 </body>
-<script>
-    function fun(){
-         document.getElementById("container").style.backgroundColor = "red";
-      
-    }
-     function rev(){
-         document.getElementById("container").style.backgroundColor = "yellow";
-      
-    }
-
-
-</script>
 </html>
